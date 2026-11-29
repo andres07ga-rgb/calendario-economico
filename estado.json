@@ -1,5 +1,5 @@
 {
-  "ultima_noche": "2026-11-29T08:44+01:00",
+  "ultima_noche": "2026-11-29T18:59+01:00",
   "programados": [
     "2026-09-30T08:15:00-04:00|USD|ADP Non-Farm Employment Change",
     "2026-09-30T08:30:00-04:00|USD|Core PCE Price Index m/m",
@@ -170,5 +170,5 @@
     "2026-11-25T08:30:00-05:00|USD|Prelim GDP Price Index q/q",
     "2026-11-26T18:30:00-05:00|JPY|Tokyo Core CPI y/y"
   ],
-  "resumen_semana": "2026-11-23"
+  "resumen_semana": "2026-11-30"
 }
