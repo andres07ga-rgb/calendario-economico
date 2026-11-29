@@ -1,5 +1,5 @@
 {
-  "ultima_noche": "2026-11-29T00:48+01:00",
+  "ultima_noche": "2026-11-29T08:44+01:00",
   "programados": [
     "2026-09-30T08:15:00-04:00|USD|ADP Non-Farm Employment Change",
     "2026-09-30T08:30:00-04:00|USD|Core PCE Price Index m/m",
@@ -86,7 +86,15 @@
     "2026-11-25T08:30:00-05:00|USD|Prelim GDP q/q",
     "2026-11-25T08:30:00-05:00|USD|Prelim GDP Price Index q/q",
     "2026-11-25T08:30:00-05:00|USD|Unemployment Claims",
-    "2026-11-26T18:30:00-05:00|JPY|Tokyo Core CPI y/y"
+    "2026-11-26T18:30:00-05:00|JPY|Tokyo Core CPI y/y",
+    "2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
+    "2026-11-30T02:29:00-05:00|EUR|German Prelim CPI m/m",
+    "2026-11-30T09:30:00-05:00|EUR|ECB President Lagarde Speaks",
+    "2026-11-30T11:30:00-05:00|EUR|ECB President Lagarde Speaks",
+    "2026-12-01T05:00:00-05:00|EUR|Core CPI Flash Estimate y/y",
+    "2026-12-01T05:00:00-05:00|EUR|CPI Flash Estimate y/y",
+    "2026-12-01T10:00:00-05:00|USD|ISM Manufacturing PMI",
+    "2026-12-01T10:00:00-05:00|USD|JOLTS Job Openings"
   ],
   "reportados": [
     "2026-09-28T09:30:00-04:00|EUR|ECB President Lagarde Speaks",

@@ -1,131 +1,149 @@
 {
-  "descargado": "2026-11-29T00:48+01:00",
+  "descargado": "2026-11-29T08:44+01:00",
   "eventos": [
     {
-      "title": "French Flash Manufacturing PMI",
-      "country": "EUR",
-      "date": "2026-11-23T03:15:00-05:00",
-      "impact": "Medium",
-      "forecast": "49.8",
-      "previous": "49.3",
-      "id": "2026-11-23T03:15:00-05:00|EUR|French Flash Manufacturing PMI"
-    },
-    {
-      "title": "French Flash Services PMI",
-      "country": "EUR",
-      "date": "2026-11-23T03:15:00-05:00",
-      "impact": "Medium",
-      "forecast": "47.4",
-      "previous": "48.4",
-      "id": "2026-11-23T03:15:00-05:00|EUR|French Flash Services PMI"
-    },
-    {
-      "title": "German Flash Manufacturing PMI",
-      "country": "EUR",
-      "date": "2026-11-23T03:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "54.1",
-      "previous": "54.2",
-      "id": "2026-11-23T03:30:00-05:00|EUR|German Flash Manufacturing PMI"
-    },
-    {
-      "title": "German Flash Services PMI",
-      "country": "EUR",
-      "date": "2026-11-23T03:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "52.4",
-      "previous": "51.7",
-      "id": "2026-11-23T03:30:00-05:00|EUR|German Flash Services PMI"
-    },
-    {
-      "title": "Flash Manufacturing PMI",
-      "country": "GBP",
-      "date": "2026-11-23T04:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "53.0",
-      "previous": "52.8",
-      "id": "2026-11-23T04:30:00-05:00|GBP|Flash Manufacturing PMI"
-    },
-    {
-      "title": "Flash Services PMI",
-      "country": "GBP",
-      "date": "2026-11-23T04:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "53.0",
-      "previous": "53.1",
-      "id": "2026-11-23T04:30:00-05:00|GBP|Flash Services PMI"
-    },
-    {
-      "title": "Flash Manufacturing PMI",
-      "country": "USD",
-      "date": "2026-11-23T09:45:00-05:00",
-      "impact": "Medium",
-      "forecast": "54.5",
-      "previous": "56.0",
-      "id": "2026-11-23T09:45:00-05:00|USD|Flash Manufacturing PMI"
-    },
-    {
-      "title": "Flash Services PMI",
-      "country": "USD",
-      "date": "2026-11-23T09:45:00-05:00",
-      "impact": "Medium",
-      "forecast": "55.6",
-      "previous": "57.9",
-      "id": "2026-11-23T09:45:00-05:00|USD|Flash Services PMI"
-    },
-    {
-      "title": "CB Consumer Confidence",
-      "country": "USD",
-      "date": "2026-11-24T10:00:00-05:00",
-      "impact": "Medium",
-      "forecast": "92.4",
-      "previous": "91.7",
-      "id": "2026-11-24T10:00:00-05:00|USD|CB Consumer Confidence"
-    },
-    {
-      "title": "Core PCE Price Index m/m",
-      "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
+      "title": "BOJ Gov Ueda Speaks",
+      "country": "JPY",
+      "date": "2026-11-29T20:05:00-05:00",
       "impact": "High",
-      "forecast": "0.3%",
-      "previous": "0.3%",
-      "id": "2026-11-25T08:30:00-05:00|USD|Core PCE Price Index m/m"
+      "forecast": "",
+      "previous": "",
+      "id": "2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks"
     },
     {
-      "title": "Prelim GDP q/q",
-      "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
-      "impact": "High",
-      "forecast": "3.5%",
-      "previous": "3.4%",
-      "id": "2026-11-25T08:30:00-05:00|USD|Prelim GDP q/q"
-    },
-    {
-      "title": "Prelim GDP Price Index q/q",
-      "country": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
+      "title": "German Prelim CPI m/m",
+      "country": "EUR",
+      "date": "2026-11-30T02:29:00-05:00",
       "impact": "Medium",
-      "forecast": "2.3%",
-      "previous": "2.3%",
-      "id": "2026-11-25T08:30:00-05:00|USD|Prelim GDP Price Index q/q"
+      "forecast": "-0.3%",
+      "previous": "-0.2%",
+      "id": "2026-11-30T02:29:00-05:00|EUR|German Prelim CPI m/m"
     },
     {
-      "title": "Monetary Policy Report Hearings",
-      "country": "GBP",
-      "date": "2026-11-25T09:15:00-05:00",
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "date": "2026-11-30T09:30:00-05:00",
       "impact": "Medium",
       "forecast": "",
       "previous": "",
-      "id": "2026-11-25T09:15:00-05:00|GBP|Monetary Policy Report Hearings"
+      "id": "2026-11-30T09:30:00-05:00|EUR|ECB President Lagarde Speaks"
     },
     {
-      "title": "Tokyo Core CPI y/y",
-      "country": "JPY",
-      "date": "2026-11-26T18:30:00-05:00",
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "date": "2026-11-30T11:30:00-05:00",
       "impact": "Medium",
-      "forecast": "3.0%",
-      "previous": "2.6%",
-      "id": "2026-11-26T18:30:00-05:00|JPY|Tokyo Core CPI y/y"
+      "forecast": "",
+      "previous": "",
+      "id": "2026-11-30T11:30:00-05:00|EUR|ECB President Lagarde Speaks"
+    },
+    {
+      "title": "Core CPI Flash Estimate y/y",
+      "country": "EUR",
+      "date": "2026-12-01T05:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "2.6%",
+      "previous": "2.5%",
+      "id": "2026-12-01T05:00:00-05:00|EUR|Core CPI Flash Estimate y/y"
+    },
+    {
+      "title": "CPI Flash Estimate y/y",
+      "country": "EUR",
+      "date": "2026-12-01T05:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "3.8%",
+      "previous": "4.0%",
+      "id": "2026-12-01T05:00:00-05:00|EUR|CPI Flash Estimate y/y"
+    },
+    {
+      "title": "ISM Manufacturing PMI",
+      "country": "USD",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "55.2",
+      "previous": "55.5",
+      "id": "2026-12-01T10:00:00-05:00|USD|ISM Manufacturing PMI"
+    },
+    {
+      "title": "JOLTS Job Openings",
+      "country": "USD",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "7.49M",
+      "previous": "7.52M",
+      "id": "2026-12-01T10:00:00-05:00|USD|JOLTS Job Openings"
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "date": "2026-12-02T03:40:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "id": "2026-12-02T03:40:00-05:00|EUR|ECB President Lagarde Speaks"
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "date": "2026-12-03T04:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "id": "2026-12-03T04:00:00-05:00|EUR|ECB President Lagarde Speaks"
+    },
+    {
+      "title": "ISM Services PMI",
+      "country": "USD",
+      "date": "2026-12-03T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "54.6",
+      "previous": "54.5",
+      "id": "2026-12-03T10:00:00-05:00|USD|ISM Services PMI"
+    },
+    {
+      "title": "Average Hourly Earnings m/m",
+      "country": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "id": "2026-12-04T08:30:00-05:00|USD|Average Hourly Earnings m/m"
+    },
+    {
+      "title": "Non-Farm Employment Change",
+      "country": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "92K",
+      "previous": "165K",
+      "id": "2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "id": "2026-12-04T08:30:00-05:00|USD|Unemployment Rate"
+    },
+    {
+      "title": "Prelim UoM Consumer Sentiment",
+      "country": "USD",
+      "date": "2026-12-04T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "53.1",
+      "previous": "51.0",
+      "id": "2026-12-04T10:00:00-05:00|USD|Prelim UoM Consumer Sentiment"
+    },
+    {
+      "title": "Prelim UoM Inflation Expectations",
+      "country": "USD",
+      "date": "2026-12-04T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "4.3%",
+      "id": "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations"
     }
   ]
 }
