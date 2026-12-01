@@ -1,6 +1,15 @@
 {
-  "descargado": "2026-11-30T15:02+01:00",
+  "descargado": "2026-12-01T06:55+01:00",
   "eventos": [
+    {
+      "title": "Spanish Parliamentary Election",
+      "country": "EUR",
+      "date": "2026-11-29T06:15:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "id": "2026-11-29T06:15:00-05:00|EUR|Spanish Parliamentary Election"
+    },
     {
       "title": "BOJ Gov Ueda Speaks",
       "country": "JPY",
@@ -60,7 +69,7 @@
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "previous": "55.5",
       "id": "2026-12-01T10:00:00-05:00|USD|ISM Manufacturing PMI"
     },
@@ -69,7 +78,7 @@
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "previous": "7.52M",
       "id": "2026-12-01T10:00:00-05:00|USD|JOLTS Job Openings"
     },
@@ -114,7 +123,7 @@
       "country": "USD",
       "date": "2026-12-04T08:30:00-05:00",
       "impact": "High",
-      "forecast": "92K",
+      "forecast": "94K",
       "previous": "165K",
       "id": "2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change"
     },
@@ -132,7 +141,7 @@
       "country": "USD",
       "date": "2026-12-04T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "previous": "51.0",
       "id": "2026-12-04T10:00:00-05:00|USD|Prelim UoM Consumer Sentiment"
     },
