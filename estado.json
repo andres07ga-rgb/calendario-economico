@@ -181,7 +181,8 @@
     "2026-12-01T05:00:00-05:00|EUR|Core CPI Flash Estimate y/y",
     "2026-12-01T05:00:00-05:00|EUR|CPI Flash Estimate y/y",
     "2026-12-01T10:00:00-05:00|USD|ISM Manufacturing PMI",
-    "2026-12-01T10:00:00-05:00|USD|JOLTS Job Openings"
+    "2026-12-01T10:00:00-05:00|USD|JOLTS Job Openings",
+    "2026-12-03T10:00:00-05:00|USD|ISM Services PMI"
   ],
   "resumen_semana": "2026-11-30"
 }
