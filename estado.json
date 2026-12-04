@@ -182,7 +182,12 @@
     "2026-12-01T05:00:00-05:00|EUR|CPI Flash Estimate y/y",
     "2026-12-01T10:00:00-05:00|USD|ISM Manufacturing PMI",
     "2026-12-01T10:00:00-05:00|USD|JOLTS Job Openings",
-    "2026-12-03T10:00:00-05:00|USD|ISM Services PMI"
+    "2026-12-03T10:00:00-05:00|USD|ISM Services PMI",
+    "2026-12-04T08:30:00-05:00|USD|Average Hourly Earnings m/m",
+    "2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
+    "2026-12-04T08:30:00-05:00|USD|Unemployment Rate",
+    "2026-12-04T10:00:00-05:00|USD|Prelim UoM Consumer Sentiment",
+    "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations"
   ],
   "resumen_semana": "2026-11-30"
 }
