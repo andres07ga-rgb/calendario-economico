@@ -1,5 +1,5 @@
 {
-  "ultima_noche": "2026-12-06T01:18+01:00",
+  "ultima_noche": "2026-12-06T08:52+01:00",
   "programados": [
     "2026-09-30T08:15:00-04:00|USD|ADP Non-Farm Employment Change",
     "2026-09-30T08:30:00-04:00|USD|Core PCE Price Index m/m",
@@ -102,7 +102,9 @@
     "2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
     "2026-12-04T08:30:00-05:00|USD|Unemployment Rate",
     "2026-12-04T10:00:00-05:00|USD|Prelim UoM Consumer Sentiment",
-    "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations"
+    "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations",
+    "2026-12-07T04:15:00-05:00|GBP|BOE Gov Bailey Speaks",
+    "2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks"
   ],
   "reportados": [
     "2026-09-28T09:30:00-04:00|EUR|ECB President Lagarde Speaks",
