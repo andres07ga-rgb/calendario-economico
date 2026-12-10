@@ -200,7 +200,8 @@
     "2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
     "2026-12-04T08:30:00-05:00|USD|Unemployment Rate",
     "2026-12-04T10:00:00-05:00|USD|Prelim UoM Consumer Sentiment",
-    "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations"
+    "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations",
+    "2026-12-09T14:00:00-05:00|USD|Federal Funds Rate"
   ],
   "resumen_semana": "2026-12-07"
 }
