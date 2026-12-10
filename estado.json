@@ -201,7 +201,11 @@
     "2026-12-04T08:30:00-05:00|USD|Unemployment Rate",
     "2026-12-04T10:00:00-05:00|USD|Prelim UoM Consumer Sentiment",
     "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations",
-    "2026-12-09T14:00:00-05:00|USD|Federal Funds Rate"
+    "2026-12-09T14:00:00-05:00|USD|Federal Funds Rate",
+    "2026-12-10T08:30:00-05:00|USD|Core CPI m/m",
+    "2026-12-10T08:30:00-05:00|USD|Core CPI y/y",
+    "2026-12-10T08:30:00-05:00|USD|CPI m/m",
+    "2026-12-10T08:30:00-05:00|USD|CPI y/y"
   ],
   "resumen_semana": "2026-12-07"
 }
