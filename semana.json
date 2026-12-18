@@ -1,5 +1,5 @@
 {
-  "descargado": "2026-12-17T23:17+01:00",
+  "descargado": "2026-12-18T06:39+01:00",
   "eventos": [
     {
       "title": "Unemployment Rate",
@@ -193,20 +193,20 @@
     {
       "title": "BOJ Policy Rate",
       "country": "JPY",
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "impact": "High",
       "forecast": "<1.50%",
       "previous": "<1.25%",
-      "id": "2026-12-17T22:30:00-05:00|JPY|BOJ Policy Rate"
+      "id": "2026-12-17T21:53:00-05:00|JPY|BOJ Policy Rate"
     },
     {
       "title": "Monetary Policy Statement",
       "country": "JPY",
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "impact": "High",
       "forecast": "",
       "previous": "",
-      "id": "2026-12-17T22:30:00-05:00|JPY|Monetary Policy Statement"
+      "id": "2026-12-17T21:53:00-05:00|JPY|Monetary Policy Statement"
     },
     {
       "title": "BOJ Press Conference",
