@@ -1,257 +1,59 @@
 {
-  "descargado": "2026-12-20T06:22+01:00",
+  "descargado": "2026-12-20T13:40+01:00",
   "eventos": [
     {
-      "title": "Unemployment Rate",
-      "country": "GBP",
-      "date": "2026-12-15T02:00:00-05:00",
-      "impact": "High",
-      "forecast": "4.6%",
-      "previous": "4.6%",
-      "id": "2026-12-15T02:00:00-05:00|GBP|Unemployment Rate"
-    },
-    {
-      "title": "Average Earnings Index 3m/y",
-      "country": "GBP",
-      "date": "2026-12-15T02:00:00-05:00",
-      "impact": "Medium",
-      "forecast": "3.4%",
-      "previous": "3.6%",
-      "id": "2026-12-15T02:00:00-05:00|GBP|Average Earnings Index 3m/y"
-    },
-    {
-      "title": "Core PPI m/m",
+      "title": "CB Consumer Confidence",
       "country": "USD",
-      "date": "2026-12-15T08:30:00-05:00",
+      "date": "2026-12-22T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "101.6",
+      "previous": "103.3",
+      "id": "2026-12-22T10:00:00-05:00|USD|CB Consumer Confidence"
+    },
+    {
+      "title": "Core PCE Price Index m/m",
+      "country": "USD",
+      "date": "2026-12-23T08:30:00-05:00",
       "impact": "High",
       "forecast": "0.2%",
       "previous": "0.3%",
-      "id": "2026-12-15T08:30:00-05:00|USD|Core PPI m/m"
+      "id": "2026-12-23T08:30:00-05:00|USD|Core PCE Price Index m/m"
     },
     {
-      "title": "PPI m/m",
+      "title": "Final GDP q/q",
       "country": "USD",
-      "date": "2026-12-15T08:30:00-05:00",
+      "date": "2026-12-23T08:30:00-05:00",
       "impact": "High",
-      "forecast": "-0.1%",
-      "previous": "0.3%",
-      "id": "2026-12-15T08:30:00-05:00|USD|PPI m/m"
+      "forecast": "4.3%",
+      "previous": "4.3%",
+      "id": "2026-12-23T08:30:00-05:00|USD|Final GDP q/q"
     },
     {
-      "title": "CPI y/y",
-      "country": "GBP",
-      "date": "2026-12-16T02:00:00-05:00",
-      "impact": "High",
-      "forecast": "3.7%",
-      "previous": "3.6%",
-      "id": "2026-12-16T02:00:00-05:00|GBP|CPI y/y"
-    },
-    {
-      "title": "French Flash Manufacturing PMI",
-      "country": "EUR",
-      "date": "2026-12-16T03:15:00-05:00",
-      "impact": "Medium",
-      "forecast": "47.9",
-      "previous": "47.9",
-      "id": "2026-12-16T03:15:00-05:00|EUR|French Flash Manufacturing PMI"
-    },
-    {
-      "title": "French Flash Services PMI",
-      "country": "EUR",
-      "date": "2026-12-16T03:15:00-05:00",
-      "impact": "Medium",
-      "forecast": "48.1",
-      "previous": "46.6",
-      "id": "2026-12-16T03:15:00-05:00|EUR|French Flash Services PMI"
-    },
-    {
-      "title": "German Flash Manufacturing PMI",
-      "country": "EUR",
-      "date": "2026-12-16T03:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "54.8",
-      "previous": "55.0",
-      "id": "2026-12-16T03:30:00-05:00|EUR|German Flash Manufacturing PMI"
-    },
-    {
-      "title": "German Flash Services PMI",
-      "country": "EUR",
-      "date": "2026-12-16T03:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "54.6",
-      "previous": "54.0",
-      "id": "2026-12-16T03:30:00-05:00|EUR|German Flash Services PMI"
-    },
-    {
-      "title": "Flash Manufacturing PMI",
-      "country": "GBP",
-      "date": "2026-12-16T04:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "52.9",
-      "previous": "52.7",
-      "id": "2026-12-16T04:30:00-05:00|GBP|Flash Manufacturing PMI"
-    },
-    {
-      "title": "Flash Services PMI",
-      "country": "GBP",
-      "date": "2026-12-16T04:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "53.0",
-      "previous": "52.0",
-      "id": "2026-12-16T04:30:00-05:00|GBP|Flash Services PMI"
-    },
-    {
-      "title": "Core Retail Sales m/m",
+      "title": "Final GDP Price Index q/q",
       "country": "USD",
-      "date": "2026-12-16T08:30:00-05:00",
-      "impact": "High",
-      "forecast": "-0.1%",
-      "previous": "0.6%",
-      "id": "2026-12-16T08:30:00-05:00|USD|Core Retail Sales m/m"
-    },
-    {
-      "title": "Retail Sales m/m",
-      "country": "USD",
-      "date": "2026-12-16T08:30:00-05:00",
-      "impact": "High",
-      "forecast": "0.0%",
-      "previous": "0.2%",
-      "id": "2026-12-16T08:30:00-05:00|USD|Retail Sales m/m"
-    },
-    {
-      "title": "EU Economic Summit",
-      "country": "EUR",
-      "date": "2026-12-17T06:15:00-05:00",
+      "date": "2026-12-23T08:30:00-05:00",
       "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "id": "2026-12-17T06:15:00-05:00|EUR|EU Economic Summit"
+      "forecast": "1.9%",
+      "previous": "1.9%",
+      "id": "2026-12-23T08:30:00-05:00|USD|Final GDP Price Index q/q"
     },
     {
-      "title": "Monetary Policy Summary",
-      "country": "GBP",
-      "date": "2026-12-17T07:00:00-05:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "id": "2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary"
-    },
-    {
-      "title": "MPC Official Bank Rate Votes",
-      "country": "GBP",
-      "date": "2026-12-17T07:00:00-05:00",
-      "impact": "High",
-      "forecast": "5-0-4",
-      "previous": "9-0-0",
-      "id": "2026-12-17T07:00:00-05:00|GBP|MPC Official Bank Rate Votes"
-    },
-    {
-      "title": "Official Bank Rate",
-      "country": "GBP",
-      "date": "2026-12-17T07:00:00-05:00",
-      "impact": "High",
-      "forecast": "4.25%",
-      "previous": "4.00%",
-      "id": "2026-12-17T07:00:00-05:00|GBP|Official Bank Rate"
-    },
-    {
-      "title": "Main Refinancing Rate",
-      "country": "EUR",
-      "date": "2026-12-17T08:15:00-05:00",
-      "impact": "High",
-      "forecast": "2.90%",
-      "previous": "2.65%",
-      "id": "2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate"
-    },
-    {
-      "title": "Monetary Policy Statement",
-      "country": "EUR",
-      "date": "2026-12-17T08:15:00-05:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "id": "2026-12-17T08:15:00-05:00|EUR|Monetary Policy Statement"
-    },
-    {
-      "title": "Philly Fed Manufacturing Index",
-      "country": "USD",
-      "date": "2026-12-17T08:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "12.3",
-      "previous": "6.3",
-      "id": "2026-12-17T08:30:00-05:00|USD|Philly Fed Manufacturing Index"
-    },
-    {
-      "title": "ECB Press Conference",
-      "country": "EUR",
-      "date": "2026-12-17T08:45:00-05:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "id": "2026-12-17T08:45:00-05:00|EUR|ECB Press Conference"
-    },
-    {
-      "title": "BOJ Policy Rate",
+      "title": "BOJ Gov Ueda Speaks",
       "country": "JPY",
-      "date": "2026-12-17T21:53:00-05:00",
+      "date": "2026-12-23T20:05:00-05:00",
       "impact": "High",
-      "forecast": "<1.50%",
-      "previous": "<1.25%",
-      "id": "2026-12-17T21:53:00-05:00|JPY|BOJ Policy Rate"
+      "forecast": "",
+      "previous": "",
+      "id": "2026-12-23T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks"
     },
     {
-      "title": "Monetary Policy Statement",
+      "title": "Tokyo Core CPI y/y",
       "country": "JPY",
-      "date": "2026-12-17T21:53:00-05:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "id": "2026-12-17T21:53:00-05:00|JPY|Monetary Policy Statement"
-    },
-    {
-      "title": "BOJ Press Conference",
-      "country": "JPY",
-      "date": "2026-12-18T01:30:00-05:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "id": "2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference"
-    },
-    {
-      "title": "Retail Sales m/m",
-      "country": "GBP",
-      "date": "2026-12-18T02:00:00-05:00",
+      "date": "2026-12-24T18:30:00-05:00",
       "impact": "Medium",
-      "forecast": "-0.3%",
-      "previous": "0.7%",
-      "id": "2026-12-18T02:00:00-05:00|GBP|Retail Sales m/m"
-    },
-    {
-      "title": "EU Economic Summit",
-      "country": "EUR",
-      "date": "2026-12-18T06:15:00-05:00",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "id": "2026-12-18T06:15:00-05:00|EUR|EU Economic Summit"
-    },
-    {
-      "title": "Revised UoM Consumer Sentiment",
-      "country": "USD",
-      "date": "2026-12-18T10:00:00-05:00",
-      "impact": "Medium",
-      "forecast": "55.8",
-      "previous": "55.7",
-      "id": "2026-12-18T10:00:00-05:00|USD|Revised UoM Consumer Sentiment"
-    },
-    {
-      "title": "Revised UoM Inflation Expectations",
-      "country": "USD",
-      "date": "2026-12-18T10:00:00-05:00",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "3.5%",
-      "id": "2026-12-18T10:00:00-05:00|USD|Revised UoM Inflation Expectations"
+      "forecast": "3.2%",
+      "previous": "2.9%",
+      "id": "2026-12-24T18:30:00-05:00|JPY|Tokyo Core CPI y/y"
     }
   ]
 }
