@@ -1,5 +1,5 @@
 {
-  "ultima_noche": "2026-12-22T11:31+01:00",
+  "ultima_noche": "2026-12-22T20:28+01:00",
   "programados": [
     "2026-09-30T08:15:00-04:00|USD|ADP Non-Farm Employment Change",
     "2026-09-30T08:30:00-04:00|USD|Core PCE Price Index m/m",
@@ -148,7 +148,8 @@
     "2026-12-23T08:30:00-05:00|USD|Core PCE Price Index m/m",
     "2026-12-23T08:30:00-05:00|USD|Final GDP q/q",
     "2026-12-23T08:30:00-05:00|USD|Final GDP Price Index q/q",
-    "2026-12-23T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks"
+    "2026-12-23T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
+    "2026-12-24T18:30:00-05:00|JPY|Tokyo Core CPI y/y"
   ],
   "reportados": [
     "2026-09-28T09:30:00-04:00|EUR|ECB President Lagarde Speaks",
