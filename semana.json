@@ -1,5 +1,5 @@
 {
-  "descargado": "2026-12-24T02:36+01:00",
+  "descargado": "2026-12-24T11:43+01:00",
   "eventos": [
     {
       "title": "CB Consumer Confidence",
@@ -40,11 +40,11 @@
     {
       "title": "BOJ Gov Ueda Speaks",
       "country": "JPY",
-      "date": "2026-12-23T20:05:00-05:00",
+      "date": "2026-12-23T22:44:00-05:00",
       "impact": "High",
       "forecast": "",
       "previous": "",
-      "id": "2026-12-23T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks"
+      "id": "2026-12-23T22:44:00-05:00|JPY|BOJ Gov Ueda Speaks"
     },
     {
       "title": "Tokyo Core CPI y/y",
