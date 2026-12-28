@@ -1,6 +1,15 @@
 {
-  "descargado": "2026-12-28T12:57+01:00",
+  "descargado": "2026-12-28T23:46+01:00",
   "eventos": [
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2026-12-28T09:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "id": "2026-12-28T09:30:00-05:00|USD|President Trump Speaks"
+    },
     {
       "title": "FOMC Meeting Minutes",
       "country": "USD",
